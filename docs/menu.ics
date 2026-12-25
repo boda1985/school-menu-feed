@@ -8,33 +8,8 @@ X-WR-TIMEZONE:America/Denver
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:2026-12-17-lunch@schoolcafe-menu
-DTSTAMP:20261224T174859Z
-DTSTART;VALUE=DATE:20261217
-DTEND;VALUE=DATE:20261218
-SUMMARY:Lunch: Beef Chile Colorado Burrito / Blueberry Yogurt Parfait and G
- ranola / Popcorn Chicken
-DESCRIPTION:Entrees: Beef Chile Colorado Burrito\, Blueberry Yogurt Parfait
-  and Granola\, Popcorn Chicken\, Strawberry Yogurt Parfait & Granola\nGrai
- ns: Dinner Roll\nVegetables: Side Salad\, Sweet Potato Tots\nFruits: Apple
-  Crisps\, Strawberry Flavored\, Seasonal Fresh Fruit
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-17-breakfast@schoolcafe-menu
-DTSTAMP:20261224T174859Z
-DTSTART;VALUE=DATE:20261217
-DTEND;VALUE=DATE:20261218
-SUMMARY:Breakfast: Cheerios Cereal / Cinnamon Chex Cereal / Frosted Corn Fl
- akes Cereal
-DESCRIPTION:Grains: Cheerios Cereal\, Cinnamon Chex Cereal\, Frosted Corn F
- lakes Cereal\, Graham Crackers\, Trix Cereal\, Whole Grain Cinnamon Roll\n
- Fruits: Apple\, Slices\, IW\nFruit-J: Apple Juice\, Very Berry Juice
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-18-lunch@schoolcafe-menu
-DTSTAMP:20261224T174859Z
+DTSTAMP:20261225T175000Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Lunch: Bean & Cheese Burrito / Teriyaki Chicken
@@ -46,7 +21,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-18-breakfast@schoolcafe-menu
-DTSTAMP:20261224T174859Z
+DTSTAMP:20261225T175000Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Breakfast: Cheerios Cereal / Cherry Frudel / Cinnamon Chex Cereal
@@ -57,7 +32,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-06-lunch@schoolcafe-menu
-DTSTAMP:20261224T174859Z
+DTSTAMP:20261225T175000Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:Lunch: Cheese and Pepperoni Pizza / Turkey and Cheese Hoagie
@@ -68,7 +43,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-06-breakfast@schoolcafe-menu
-DTSTAMP:20261224T174859Z
+DTSTAMP:20261225T175000Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:Breakfast: Pancake & Sausage Breakfast Sandwich
@@ -81,7 +56,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-07-lunch@schoolcafe-menu
-DTSTAMP:20261224T174859Z
+DTSTAMP:20261225T175000Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:Lunch: Beef Chile Colorado Burrito / Blueberry Yogurt Parfait and G
@@ -94,7 +69,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-07-breakfast@schoolcafe-menu
-DTSTAMP:20261224T174859Z
+DTSTAMP:20261225T175000Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:Breakfast: Cheerios Cereal / Cinnamon Chex Cereal / Frosted Corn Fl
@@ -106,7 +81,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-08-lunch@schoolcafe-menu
-DTSTAMP:20261224T174859Z
+DTSTAMP:20261225T175000Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Lunch: BBQ Pork Sandwich / Chicken Corn Dog
@@ -118,7 +93,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-08-breakfast@schoolcafe-menu
-DTSTAMP:20261224T174859Z
+DTSTAMP:20261225T175000Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Breakfast: Blueberry Waffle / Cheerios Cereal / Cinnamon Chex Cerea
@@ -131,7 +106,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-11-lunch@schoolcafe-menu
-DTSTAMP:20261224T174859Z
+DTSTAMP:20261225T175000Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:Lunch: Mac and Cheese / Soy Butter & Grape Jelly Sandwich
@@ -142,7 +117,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-11-breakfast@schoolcafe-menu
-DTSTAMP:20261224T174859Z
+DTSTAMP:20261225T175000Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:Breakfast: Chicken Sausage & Cheese Stuffed Waffle
@@ -154,7 +129,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-12-lunch@schoolcafe-menu
-DTSTAMP:20261224T174859Z
+DTSTAMP:20261225T175000Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Lunch: Bean & Cheese Burrito / Cheese and Pepperoni Pizza Only for 
@@ -168,7 +143,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-12-breakfast@schoolcafe-menu
-DTSTAMP:20261224T174859Z
+DTSTAMP:20261225T175000Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Breakfast: Cheerios Cereal / Cinnamon Chex Cereal / Frosted Corn Fl
@@ -182,7 +157,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-13-lunch@schoolcafe-menu
-DTSTAMP:20261224T174859Z
+DTSTAMP:20261225T175000Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:Lunch: Cheese and Pepperoni Pizza / Italian Trio Hoagie
@@ -193,7 +168,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-13-breakfast@schoolcafe-menu
-DTSTAMP:20261224T174859Z
+DTSTAMP:20261225T175000Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:Breakfast: Mini Strawberry Pancakes
@@ -206,7 +181,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-14-lunch@schoolcafe-menu
-DTSTAMP:20261224T174859Z
+DTSTAMP:20261225T175000Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:Lunch: Beef Chile Colorado Burrito / Blueberry Yogurt Parfait and G
@@ -219,7 +194,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-14-breakfast@schoolcafe-menu
-DTSTAMP:20261224T174859Z
+DTSTAMP:20261225T175000Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:Breakfast: Cheerios Cereal / Cinnamon Chex Cereal / Frosted Corn Fl
@@ -227,6 +202,30 @@ SUMMARY:Breakfast: Cheerios Cereal / Cinnamon Chex Cereal / Frosted Corn Fl
 DESCRIPTION:Grains: Cheerios Cereal\, Cinnamon Chex Cereal\, Frosted Corn F
  lakes Cereal\, Graham Crackers\, Trix Cereal\, Whole Grain Cinnamon Roll\n
  Fruits: Apple\, Slices\, IW\nFruit-J: Apple Juice\, Very Berry Juice
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-15-lunch@schoolcafe-menu
+DTSTAMP:20261225T175000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Lunch: Beef Chili / Twisted Cheese Stuffed Breadsticks
+DESCRIPTION:Entrees: Beef Chili\, Twisted Cheese Stuffed Breadsticks\nGrain
+ s: Fritos Corn Chips\nVegetables: Sliced Cucumber\, Tater Tots\nFruits: Ap
+ ple\, Slices\, IW\, Fruit Juice Slush Blue Raspberry\, Fruit Juice Slush K
+ iwi Strawberry\, Fruit Juice Slush Mango Peach\, Fruit Juice Slush Paradis
+ e Punch
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-15-breakfast@schoolcafe-menu
+DTSTAMP:20261225T175000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Breakfast: Cheerios Cereal / Cherry Frudel / Cinnamon Chex Cereal
+DESCRIPTION:Grains: Cheerios Cereal\, Cherry Frudel\, Cinnamon Chex Cereal\
+ , Frosted Corn Flakes Cereal\, Graham Crackers\, Trix Cereal\nFruits: Dice
+ d Pears\nFruit-J: Apple Juice\, Very Berry Juice
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
